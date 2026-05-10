@@ -1,0 +1,16 @@
+**AuAuctions Wiki**
+
+* [Home](Home)
+* [Configuration](Configuration)
+* [Commands](Commands)
+* [Permissions](Permissions)
+* [GUIs](GUIs)
+* [Categories](Categories)
+* [Filters](Filters)
+* [Economy](Economy)
+* [Webhooks](Webhooks)
+* [Placeholders](Placeholders)
+* [Hooks](Hooks)
+* [Migration](Migration)
+* [API](API)
+* [FAQ](FAQ)
