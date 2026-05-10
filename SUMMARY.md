@@ -1,0 +1,16 @@
+# Table of contents
+
+* [Home](Home.md)
+* [Configuration](Configuration.md)
+* [Commands](Commands.md)
+* [Permissions](Permissions.md)
+* [GUIs](GUIs.md)
+* [Categories](Categories.md)
+* [Filters](Filters.md)
+* [Economy](Economy.md)
+* [Webhooks](Webhooks.md)
+* [Placeholders](Placeholders.md)
+* [Hooks](Hooks.md)
+* [Migration](Migration.md)
+* [API](API.md)
+* [FAQ](FAQ.md)
